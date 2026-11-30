@@ -1,0 +1,46 @@
+name: Bug Report
+description: Report a bug, crash, or unexpected behavior.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: input
+    id: version
+    attributes:
+      label: App / Project Version & Build
+      description: Version and build number where you observed the issue.
+      placeholder: "e.g. 1.0.0 (Build 19)"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: OS / Browser / Device Environment
+      placeholder: "e.g. macOS 26.5, iOS 26.5 (iPhone 17 Pro), or Safari 26"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the actual behavior and what you expected to happen instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Minimal steps to reliably reproduce the issue.
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Screenshots, Logs & Extra Context
+      description: Optional screenshots, console logs, or relevant configuration details.
+    validations:
+      required: false
