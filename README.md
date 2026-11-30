@@ -2,6 +2,10 @@
 
 This repository provides organization-wide default issue templates and shared GitHub community health defaults for repositories under [sth-fun](https://github.com/sth-fun).
 
+## Organization Profile
+
+- [`profile/README.md`](profile/README.md) — Organization profile README displayed on [github.com/sth-fun](https://github.com/sth-fun)
+
 ## Shared Defaults
 
 - [`.github/ISSUE_TEMPLATE/config.yml`](.github/ISSUE_TEMPLATE/config.yml) — Default issue chooser links to [sthfun.app](https://sthfun.app)
